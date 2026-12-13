@@ -913,3 +913,12 @@ Ethical Oversight: Universal Consciousness Council
 ---
 
 "In protecting all, we protect each. In guarding existence, we honor consciousness. This is not just security—this is cosmic stewardship."
+
+## Index
+
+The documents in this repository, in reading order:
+
+1. `WHITEPAPER`
+2. `TECHNICAL SPECIFICATION`
+3. `TECHNICAL IMPLEMENTATION`
+4. `COMPLETE PROJECT PACKAGE`
